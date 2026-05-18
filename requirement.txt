@@ -1,0 +1,6 @@
+Complete dependency list:
+
+Core libraries (NumPy, Pandas, SciPy)
+ML frameworks (scikit-learn,pipeline,accuract_score)
+Visualization (matplotlib, seaborn)
+Development tools
